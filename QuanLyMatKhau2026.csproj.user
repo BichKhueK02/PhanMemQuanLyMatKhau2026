@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>E:\QuanLyMatKhau2026\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Form10_KhaiBaoMatMa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form11_XacThucQuyenAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1_DangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form2_TrangChu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form3_KyTuDacBiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form4_DichVu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form5_CaiDat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form6_TaoTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form7_QuenMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form8_CaiDatHeThong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form9_DichVuSo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_TrangChu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
